@@ -32,7 +32,7 @@
   <name>Confluence Migration Toolkit - Parent POM</name>
   <properties>
     <licensing.version>1.33.1</licensing.version>
-    <confluence-xml.version>9.96.7</confluence-xml.version>
+    <confluence-xml.version>9.97.0</confluence-xml.version>
     <confluence-migrator.version>1.43.6</confluence-migrator.version>
     <pro-macros.version>1.33.1</pro-macros.version>
     <task-manager.version>3.12.0</task-manager.version>
