@@ -137,6 +137,13 @@
         <version>${task-manager.version}</version>
         <type>xar</type>
       </dependency>
+      <!-- Needed for the offline install. Remove once Pro Macros depends on macro-date-ui 3.12.1. -->
+      <dependency>
+        <groupId>com.xwiki.date</groupId>
+        <artifactId>macro-date-ui</artifactId>
+        <version>3.12.1</version>
+        <type>xar</type>
+      </dependency>
       <dependency>
         <groupId>com.xwiki.jirapro</groupId>
         <artifactId>jira-pro</artifactId>
