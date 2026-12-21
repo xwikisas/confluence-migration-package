@@ -34,7 +34,7 @@
     <licensing.version>1.33.1</licensing.version>
     <confluence-xml.version>9.97.0</confluence-xml.version>
     <confluence-migrator.version>1.44.0</confluence-migrator.version>
-    <pro-macros.version>1.33.1</pro-macros.version>
+    <pro-macros.version>1.33.2</pro-macros.version>
     <task-manager.version>3.12.1</task-manager.version>
     <jira-pro.version>1.0.3</jira-pro.version>
     <blog-application.version>9.15.16</blog-application.version>
